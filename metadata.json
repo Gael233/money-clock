@@ -1,0 +1,5 @@
+{
+  "name": "MoneyClock",
+  "description": "A warm, skeuomorphic wage tracker and task manager that visualizes your earnings in real-time to keep you motivated.",
+  "requestFramePermissions": []
+}
